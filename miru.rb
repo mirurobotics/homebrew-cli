@@ -5,20 +5,20 @@
 class Miru < Formula
   desc "Configuration management for Robotics"
   homepage "https://docs.mirurobotics.com"
-  version "0.12.5"
+  version "0.12.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mirurobotics/cli/releases/download/v0.12.5/cli_Darwin_x86_64.tar.gz"
-      sha256 "42106ba69c1b24a2bfd15ccc1e84257f66836f00004d4abaa805362a5d8d29f0"
+      url "https://github.com/mirurobotics/cli/releases/download/v0.12.6/cli_Darwin_x86_64.tar.gz"
+      sha256 "db7b8292f3f6da23a6537d88d703eec17b7d731fd891275fda02882d8bbf4c6c"
 
       define_method(:install) do
         bin.install "miru"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mirurobotics/cli/releases/download/v0.12.5/cli_Darwin_arm64.tar.gz"
-      sha256 "04055f2626fedeb540b81929ff9781d2c2b0feaaad1f9785902b361e6e101776"
+      url "https://github.com/mirurobotics/cli/releases/download/v0.12.6/cli_Darwin_arm64.tar.gz"
+      sha256 "e5cf7684d29db044189cd52872e558ac36175a89d78e29aa322067567c00c598"
 
       define_method(:install) do
         bin.install "miru"
@@ -28,15 +28,15 @@ class Miru < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirurobotics/cli/releases/download/v0.12.5/cli_Linux_x86_64.tar.gz"
-      sha256 "bab721efc4e8bcbacb1baa0906db1f44e9972c8cda36d9bc68a4eb442111b508"
+      url "https://github.com/mirurobotics/cli/releases/download/v0.12.6/cli_Linux_x86_64.tar.gz"
+      sha256 "b6c3926d9c49b2335575ff405b48651f58127428d556249d92349a9d67d40520"
       define_method(:install) do
         bin.install "miru"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mirurobotics/cli/releases/download/v0.12.5/cli_Linux_arm64.tar.gz"
-      sha256 "407189db2984bed2d0b92948db5a855e0c1844bca98f7a496c9715824325ad5e"
+      url "https://github.com/mirurobotics/cli/releases/download/v0.12.6/cli_Linux_arm64.tar.gz"
+      sha256 "4a62e9c17186275a47609da712071b17c872a8db442154a6ca859106cad79e07"
       define_method(:install) do
         bin.install "miru"
       end
